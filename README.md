@@ -154,6 +154,14 @@ mba-business-audit/
 - **Собирает офлайн HTML-портал стратегии (`build_portal.py`):** владелец читает всю стратегию в удобном интерфейсе с меню, поиском `⌘K`, аккордеонами, кнопками копирования офферов и интерактивным трекером задач вместо сырых `.md` файлов.
 - **Обновляет сайт волнами без провала по SEO:** сверяет целевые фразы и правила аудита до правок, раздаёт непересекающиеся файлы параллельным субагентам, а после финальной сборки прогоняет каждую страницу `dist/` через `audit_built_site.py` и двухдвижковый Playwright (Chromium + WebKit iPhone).
 
+Парный скилл для самого SaaS-продукта (меню, кнопки, пути клиентов, онбординг, NRR): [`saas-product-mba`](https://github.com/Hwingard/saas-product-mba).
+
+---
+
+## Sister Skill
+
+Building or overhauling the **inside of a SaaS app** (OOUX menus, button hierarchy, 5-state screens, PLG onboarding/retention flows, event telemetry, and Playwright role QA)? Pair this with [`saas-product-mba`](https://github.com/Hwingard/saas-product-mba).
+
 ---
 
 ## License
